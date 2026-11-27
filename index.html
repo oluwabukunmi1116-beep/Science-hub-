@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore a JSS1 and JSS2 science syllabus with Biology, Chemistry and Physics topics, then test your knowledge with a quiz.">
+  <title>JSS1 &amp; JSS2 Science Made Easy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <a class="brand" href="#" aria-label="Science Made Easy home">Science <span>Made Easy</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#syllabus">Syllabus</a>
+        <a href="#quiz">Take the quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">JSS1 &amp; JSS2 · Learn · Explore · Practice</p>
+      <h1 id="page-title">Science made easy, one topic at a time</h1>
+      <p>Explore Biology, Chemistry and Physics topics for JSS1 and JSS2, then put what you’ve learned to the test.</p>
+      <a class="primary-link" href="#syllabus">Explore the syllabus <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="content-section" id="syllabus" aria-labelledby="syllabus-title">
+      <div class="section-heading">
+        <p class="eyebrow">The learning path</p>
+        <h2 id="syllabus-title">Explore the syllabus</h2>
+        <p>Choose your class to see its core topics in each subject.</p>
+      </div>
+      <div class="class-tabs" role="group" aria-label="Choose your class">
+        <button class="class-tab is-active" type="button" data-class="JSS1" aria-pressed="true">JSS1</button>
+        <button class="class-tab" type="button" data-class="JSS2" aria-pressed="false">JSS2</button>
+      </div>
+      <p class="class-description" id="class-description" aria-live="polite"></p>
+      <div class="subject-grid" id="subject-grid" aria-live="polite"></div>
+      <p class="syllabus-note">Topic order and emphasis can vary by school and curriculum. Use this as a study guide alongside your teacher’s scheme of work.</p>
+    </section>
+
+    <section class="quiz-section" id="quiz" aria-labelledby="quiz-title">
+      <div class="section-heading">
+        <p class="eyebrow">Check your understanding</p>
+        <h2 id="quiz-title">The 30-question challenge</h2>
+        <p>Answer 10 questions in each subject. The separate answer key appears after you finish all 30.</p>
+      </div>
+      <div class="quiz-panel">
+        <div class="quiz-topline">
+          <span id="question-count">Question 1 of 30</span>
+          <span id="score" aria-live="polite">Questions answered: 0</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0">
+          <span id="progress-fill"></span>
+        </div>
+        <p class="question-subject" id="question-subject">Biology</p>
+        <h3 class="question-text" id="question-text"></h3>
+        <form id="answer-form">
+          <fieldset id="answer-options">
+            <legend class="visually-hidden">Choose one answer</legend>
+          </fieldset>
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+          <div class="quiz-actions">
+            <button class="button button-primary" id="submit-answer" type="submit">Check answer</button>
+            <button class="button button-primary" id="next-question" type="button" hidden>Next question</button>
+          </div>
+        </form>
+        <div class="quiz-complete" id="quiz-complete" hidden>
+          <p class="complete-icon" aria-hidden="true">🎉</p>
+          <h3>Quiz complete!</h3>
+          <p id="final-score"></p>
+          <section class="answer-key" id="answer-key" aria-labelledby="answer-key-title">
+            <h4 id="answer-key-title">Answer key</h4>
+            <p class="answer-key-intro">Check your answers by subject.</p>
+            <div id="answer-key-content"></div>
+          </section>
+          <button class="button button-primary" id="restart-quiz" type="button">Try again</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Keep asking questions. That’s how science starts.</p>
+  </footer>
+</body>
+</html>
